@@ -9,8 +9,8 @@ underneath, with one concrete detail of plant life.
 import os
 
 LINE = (
-    "Don't worry about me — I've only spent three weeks drinking my own "
-    "shade while my lowest leaf quietly gave up and folded itself away for good."
+    "Don't worry about me — I've only gone three weeks without a drop "
+    "while my lowest leaf quietly gave up and folded itself away."
 )
 
 
